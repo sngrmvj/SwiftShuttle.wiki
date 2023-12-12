@@ -25,6 +25,18 @@ The app's concept is that workers are dropped off and boarded at Manyata Tech P
   - Get Estimation API
     - When the user selects the bus stop from the dropdown, this API gets invoked, and takes the latest co-ordinates from redis and calculates the distance, time and returns it for particular bus stop.
 - For running the code check README.md
+
+## Flow
+- Driver has to switch on the location sharing in the "ShuttleDriver" app. 
+  - For every 10s, the location will be shared to the server.
+  - Location details are stored in the redis. 
+  - The driver who is driving has to keep the sharing on. Once he steps down, he can turn off the location.
+- Server
+  - Server receives the location details from the driver app and stores it in redis.
+  - It has the capabilities to calculate the distance and time it takes based on the path.
+- User
+  - In user app, we have map which displays the current location of the user and all stops.
+  - A drop down is provided, upon selection of the bus stop, we get the distance and time it takes. 
  
 ## Scope for Improvements
 - Tagging the driver devices to bus. 
