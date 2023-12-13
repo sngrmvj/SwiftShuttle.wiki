@@ -41,7 +41,7 @@ The app's concept is that workers are dropped off and boarded at Manyata Tech P
 ## Scope for Improvements
 - Tagging the driver devices to bus. 
   - If we do that, we can improve our display of distance and time specific to the bus. Currently it is the current running bus. 
-- Possibility of live tracking 
+- Possibility of live tracking on the user app
 - We can improve the design changes in the User and driver app.
 
 ## Sample Screenshots
