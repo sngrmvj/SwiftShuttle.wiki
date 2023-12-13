@@ -5,7 +5,7 @@ Welcome to the SwiftShuttle WiKi!
 The app's concept is that workers are dropped off and boarded at Manyata Tech Park by a shuttle that circles the tech park. It is difficult to track and difficult to determine the shuttle's whereabouts. The application is intended to assist Manyata employees in locating the bus and determining its distance from the tech park's specified bus stops. With this app, employees will find it simple to leave the workplace whenever they want to. Instead of waiting around at the bus stop for a long time for the shuttle to arrive, they can check the shuttle's location and get going.
 
 ## Architecture Diagram
-![Architecture Diagram](Assets/Architecture Diagram.jpg)
+![Architecture Diagram](https://github.com/sngrmvj/SwiftShuttle/blob/main/Assets/Architecture.jpg)
 - In our architecture diagram, we have 2 react native apps and 1 python fast api backend to calculate the distance.
 - User (react native)
   - It displays the map of Manayata tech park.
@@ -46,6 +46,6 @@ The app's concept is that workers are dropped off and boarded at Manyata Tech P
 
 ## Sample Screenshots
 #### Driver
-![Driver Live Location sharing](https://github.com/sngrmvj/SwiftShuttle/tree/main/Assets/Assets/Dlive.png)
+![Driver Live Location sharing](https://github.com/sngrmvj/SwiftShuttle/blob/main/Assets/Dlive.png)
 #### User
-![User](https://github.ibm.com/CIO-Ideathon-Q4-2023/Shuttle-service-app-Techjutsu/blob/main/Assets/User.png)
+![User](https://github.com/sngrmvj/SwiftShuttle/blob/main/Assets/User.png)
